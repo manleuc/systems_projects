@@ -1,0 +1,10 @@
+507231,507234c507231,507234
+< Page Faults        : 49862
+< Writes to disk     : 17574
+< Average Memory Access Time: 23609.025038
+< Max Swap Size      : 8304 KB
+---
+> Page Faults        : 98557
+> Writes to disk     : 44904
+> Average Memory Access Time: 51481.770701
+> Max Swap Size      : 8208 KB

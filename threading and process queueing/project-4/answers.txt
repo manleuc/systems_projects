@@ -1,0 +1,38 @@
+CS 2200 Fall 2024
+Project 4
+
+Name:
+GT Username:
+
+Problem 1B (FCFS Scheduler)
+----------
+
+1 CPU: Total execution time: 70.2 s
+2 CPUs: Total execution time: 42.3 s
+4 CPUs: Total execution time: 37.3 s
+No, there is not a linear relationship between the number of CPUs and total execution time. The difference between 1 CPU and 2 CPUs is greater than the difference between 2 and 4, indicating a curve. The higher CPU utilization in 2 CPUs vs 4 CPUs has a minimal improvement because most of the time is spent waiting for a process or dependencies to become available again. The greater number of CPUs doesn't matter if all of them are idle waiting for other CPUs to complete or they are in the I/O queue. 
+
+Problem 2B (Round-Robin)
+----------
+
+800ms -> 317.1 s
+600ms -> 302.3 s
+400ms -> 291.7 s
+200ms -> 284.4 s
+The relationship between waiting time and time slice length is a negative linear relationship. In a real OS, the overhead from context switching and restarting processes will result in longer times compared to time saved from a reduced waiting time within each process.
+
+Problem 3B (Preemptive Priority)
+----------
+
+Reducing starvation for priority scheduling involves aging, which gradually increase the priority of processes as they are sitting in the queue for a threshold of time. The gradual increase would still give higher priority processes the initial importance they are given while allowing old low priority processes to not be stuck in the queue.
+
+
+
+Problem 4 (The Priority Inversion Problem)
+---------
+
+Calculate a dependency weight for each process, and sum the weights of dependencies required by any high-priority processes relying on them. Temporarily raise the priority of the low priority process to the level of the high priority process to ensure that there is a higher priority than medium level processes. We can average the dependency weight across the levels of priority in order to prevent starvation of medium priority level processes. Using the proportional average ensures that medium priority processes are given a fair chance. 
+
+
+
+
